@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["263FKRHFQM.co.wildlifeai.graphvision"],
+        "components": [
+          { "/": "/auth", "comment": "Meta DAT registration callback" },
+          { "/": "/auth/*", "comment": "Meta DAT registration callback subpaths" }
+        ]
+      }
+    ]
+  }
+}

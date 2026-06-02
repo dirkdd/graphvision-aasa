@@ -1,0 +1,16 @@
+# Render Blueprint — hosts the GraphVision apple-app-site-association (AASA)
+# that backs the Meta DAT universal-link registration callback.
+#
+# Served at https://dat.wildlifeai.co/.well-known/apple-app-site-association
+# once the custom domain is attached to this static site.
+services:
+  - type: web
+    name: graphvision-aasa
+    runtime: static
+    buildCommand: echo "static site, no build step"
+    staticPublishPath: ./public
+    headers:
+      # Apple's AASA file has no extension; pin its Content-Type to JSON.
+      - path: /.well-known/apple-app-site-association
+        name: Content-Type
+        value: application/json
